@@ -7,4 +7,4 @@ Subject: **Azure data**
 Developing.
 
 # Deploying
-Using Jenkins(https://jenkins-ci.org/). More at 
+Using Jenkins(https://jenkins-ci.org/). More at **Deploying** page
