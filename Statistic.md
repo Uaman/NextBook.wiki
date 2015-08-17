@@ -1,4 +1,4 @@
-**This methods are created by one person, so if you see better architecture then tell about it, we should improve it. Methods can be added if they are necessary. In process of improving.**
+**These methods are created by one person, so if you see better architecture then tell about it, we should improve it. Methods can be added if they are necessary. In process of improving.**
 
 For user activity tracking we use keen.io service and it's API.  [Keen.io](http://keen.io/)
 You should register on this service and ask **vasya.kutsyk@gmail.com** to add you to PROJECT MEMBERS. After this you will be able to get statistic data and work with them using keen.io service.  
