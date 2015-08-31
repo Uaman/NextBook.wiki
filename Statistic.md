@@ -34,7 +34,9 @@ public @ResponseBody boolean addUser(@RequestBody RegisterUserForm form){
         role.setId(1);
         user.setRole(role);
         user = userProvider.update(user);
+
         statisticUtil.RegistrationEvent(user);
+
         return user != null;
 }
 ```
