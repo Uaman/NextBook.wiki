@@ -23,7 +23,7 @@ This class have such methods:
         `role.setId(1);`  
         `user.setRole(role);`  
         `user = userProvider.update(user);`  
-        **`StatisticUtil.RegistrationEvent(user);`**  
+        **`statisticUtil.RegistrationEvent(user);`**  
         `return user != null;`  
     `}`  
 
